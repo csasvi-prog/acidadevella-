@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lim version="5.6.2">
+    <config>
+        <idioma>0</idioma>
+        <licencia></licencia>
+        <corfondo>B3B698</corfondo>
+        <corbanda>57CD1F</corbanda>
+        <cornavega>FF0000</cornavega>
+        <cormensaxes>000000</cormensaxes>
+        <cortexto>400040</cortexto>
+        <titulo>A CIDADE VELLA DE A CORUÑA</titulo>
+        <informe>1</informe>
+        <botonson>1</botonson>
+        <maximizar>1</maximizar>
+        <desordenar>0</desordenar>
+        <correcto son="" modo="1" >CORRECTO</correcto>
+        <incorrecto son="" modo="1" >INCORRECTO</incorrecto>
+        <modomenu>1</modomenu>
+        <liga ir="1">.</liga>
+        <liga ir="1">**INICIO**</liga>
+        <liga ir="4">Índice de actividades 1</liga>
+        <liga ir="5">Índice de actividades 2</liga>
+        <liga ir="3">Índice de crebacabezas</liga>
+        <liga ir="27">Enlaces de interés</liga>
+    </config>
+    <libro>
+        <paxina id="1" >
+              <tipo>2</tipo>
+            <nonpasar atras="1" >0</nonpasar>
+              <imaxe posx="0" posy="-34">ciudadviejaDFGDSFGGFHF.jpg</imaxe>
+        </paxina>
+        <paxina id="2" >
+              <tipo>2</tipo>
+            <nonpasar atras="1" >0</nonpasar>
+              <imaxe auto="1"  posx="0" posy="-4">Peirao.jpg</imaxe>
+              <texto posx="248" posy="183" ancho="422" largo="282"><![CDATA[
+<p align="left">
+<font color="#000000" face="Verdana" size="32"> A Cidade Vella xa estaba aí. Hai moitos anos. Cando  só había barcos movidos pola forza do vento  ou dos remos. Cando  as galernas do  Atlántico percibíanse con intensidade . A Pena das Ánimas (onde está o actual Dique de Abrigo )  foi causa  de moitas desgracias para a xente do mar . Tamén foi testigo da chegada e partida de moitos barcos que fixeron historia. </font><font color="#000000" face="Verdana" size="14"> <br>
+<br>
+<br>
+</font></p>
+]]></texto>
+              <cfondo>A5C7B5</cfondo>
+              <ctexto>000000</ctexto>
+              <chtml>1</chtml>
+        </paxina>
+        <paxina id="3" >
+              <tipo>28</tipo>
+              <cabeceira>Índice de crebacabezas</cabeceira>
+              <boton texto="Fachada C. CIDADE VELLA">6</boton>
+              <boton texto="Praza das Bárbaras">7</boton>
+              <boton texto="Porta do Parrote">8</boton>
+              <boton texto="Praza das Bárbaras">9</boton>
+              <boton texto="Porta do Parrote">10</boton>
+              <boton texto="Castelo de San Antón">11</boton>
+              <boton texto="Praza das Bárbaras">12</boton>
+              <boton texto="Praza das Bárbaras">13</boton>
+              <boton texto="Porta do Parrote">14</boton>
+        </paxina>
+        <paxina id="4" >
+              <tipo>28</tipo>
+              <cabeceira>Índice de actividades 1</cabeceira>
+              <boton texto="Sopa de letras">15</boton>
+              <boton texto="Completa texto">16</boton>
+              <boton texto="Identifica imaxes">17</boton>
+              <boton texto="Completa  frases">18</boton>
+              <boton texto="Palabra segreda">19</boton>
+              <boton texto="Palabra segreda">20</boton>
+              <boton texto="Relaciona casas e rúas">21</boton>
+              <boton texto="Ordena esta oración">22</boton>
+              <boton texto="Ordena esta oración">23</boton>
+              <boton texto="Relaciona casas e rúas">24</boton>
+        </paxina>
+        <paxina id="5" >
+              <tipo>28</tipo>
+              <cabeceira>Índice de actividades  2</cabeceira>
+              <boton texto="Relaciona frases">25</boton>
+              <boton texto="Identifica lugares">26</boton>
+              <boton texto="Enlaces de interés">27</boton>
+              <boton texto="Poster da Cidade Vella ">28</boton>
+              <boton texto="Maqueta da Cidade Vella">29</boton>
+              <boton texto="Información técnica">30</boton>
+        </paxina>
+        <paxina id="6" >
+              <tipo>3</tipo>
+              <cabeceira>Ordena a fachada do CEIP Cidade Vella .</cabeceira>
+              <imaxe>ceip-montel-touzet-66238_01_hd-750x475.jpg</imaxe>
+              <filas>7</filas>
+              <columnas>7</columnas>
+              <reixa>1</reixa>
+            <forma>0</forma>
+        </paxina>
+        <paxina id="7" >
+              <tipo>3</tipo>
+              <cabeceira>P. das Bárbaras. Debuxo de  Quique . 3º</cabeceira>
+              <imaxe>img068.jpg</imaxe>
+              <filas>5</filas>
+              <columnas>4</columnas>
+              <reixa>1</reixa>
+            <forma>0</forma>
+        </paxina>
+        <paxina id="8" >
+              <tipo>3</tipo>
+              <cabeceira>Porta do Parrote.Debuxo de Alba.  3º</cabeceira>
+              <imaxe>img059.jpg</imaxe>
+              <filas>5</filas>
+              <columnas>4</columnas>
+              <reixa>1</reixa>
+            <forma>0</forma>
+        </paxina>
+        <paxina id="9" >
+              <tipo>3</tipo>
+              <cabeceira>P. Bárbaras. Debuxos  de Marta, Mikel e Simón. 4º</cabeceira>
+              <imaxe>img061.jpg</imaxe>
+              <filas>5</filas>
+              <columnas>4</columnas>
+              <reixa>1</reixa>
+            <forma>0</forma>
+        </paxina>
+        <paxina id="10" >
+              <tipo>3</tipo>
+              <cabeceira>P.do Parrote. Debuxo de Rocío e Lola. 4º.</cabeceira>
+              <imaxe>img062.jpg</imaxe>
+              <filas>5</filas>
+              <columnas>4</columnas>
+              <reixa>1</reixa>
+            <forma>0</forma>
+        </paxina>
+        <paxina id="11" >
+              <tipo>3</tipo>
+              <cabeceira>C. de San Antón. Debuxo de Jaime e Álex. 5º.</cabeceira>
+              <imaxe>img065.jpg</imaxe>
+              <filas>5</filas>
+              <columnas>4</columnas>
+              <reixa>1</reixa>
+            <forma>0</forma>
+        </paxina>
+        <paxina id="12" >
+              <tipo>3</tipo>
+              <cabeceira>P. das Bárbaras. Debuxo de Jaime e Álex. 5º.</cabeceira>
+              <imaxe>img064.jpg</imaxe>
+              <filas>5</filas>
+              <columnas>4</columnas>
+              <reixa>1</reixa>
+            <forma>0</forma>
+        </paxina>
+        <paxina id="13" >
+              <tipo>3</tipo>
+              <cabeceira>P. das Bárbaras. Debuxo de José. 6º.</cabeceira>
+              <imaxe>img067.jpg</imaxe>
+              <filas>5</filas>
+              <columnas>4</columnas>
+              <reixa>1</reixa>
+            <forma>0</forma>
+        </paxina>
+        <paxina id="14" >
+              <tipo>3</tipo>
+              <cabeceira>Porta do Parrote. Debuxo de Lucas. 6º.</cabeceira>
+              <imaxe>img066.jpg</imaxe>
+              <filas>5</filas>
+              <columnas>4</columnas>
+              <reixa>1</reixa>
+            <forma>0</forma>
+        </paxina>
+        <paxina id="15" >
+              <tipo>4</tipo>
+              <cabeceira>Rúas e prazas</cabeceira>
+              <modo>1</modo>
+              <sopa enun="Rúa do noso colexio">Ferrarias</sopa>
+              <sopa enun="Praza da Fonte do Desexo">Azcárraga</sopa>
+              <sopa enun="Rúa do Centro Cívico">Amargura</sopa>
+              <sopa enun="Rúa onde estivo o antigo consistorio">Damas</sopa>
+              <sopa enun="Rúa co nome dun rei">Afonso IX</sopa>
+              <enunciado>1</enunciado>
+              <colorea>0</colorea>
+              <cadro>1</cadro>
+        </paxina>
+        <paxina id="16" >
+              <tipo>29</tipo>
+              <cabeceira>Completa este texto .</cabeceira>
+              <pe>texto</pe>
+              <texto><![CDATA[ Na Cidade Vella hai  unha serie de edificios relixiosos  como  o convento de  Santo  *Domingo* , o convento das *Bárbaras*  , a  *colexiata* de  Santa María  e a igrexa de *Santiago*]]></texto>
+              <ctexto>000000</ctexto>
+              <modo>1</modo>
+              <forma>16</forma>
+        </paxina>
+        <paxina id="17" >
+              <tipo>44</tipo>
+              <cabeceira>Identifica estas portas das murallas.</cabeceira>
+              <cousa nome="Porta do Cravo" son="">ppclavo.JPG</cousa>
+              <cousa nome="Porta do Parrote" son="">pparrote.jpg</cousa>
+              <cousa nome="Porta  de San  Miguel" son="">psani_miguel.jpg</cousa>
+        </paxina>
+        <paxina id="18" >
+              <tipo>18</tipo>
+              <cabeceira>Completa estas frases.</cabeceira>
+              <modo>1</modo>
+              <completa ant="O colexio " post="está na Rúa Ferrerarías">Cidade Vella</completa>
+              <completa ant="A praza de" post="ten a fonte dos desexos">Azcárraga</completa>
+              <completa ant="Na rúa" post="está o Centro Cívico">Amargura</completa>
+        </paxina>
+        <paxina id="19" >
+              <tipo>19</tipo>
+              <cabeceira>Averigua  a palabra segreda .</cabeceira>
+              <imaxe>images.jpg</imaxe>
+              <texto><![CDATA[O castelo de san Antón foi antes un hospital onde se atopaba xente con enfermidades contaxiosas como a lepra. É dicir un]]></texto>
+              <resp texto="">lazareto</resp>
+              <modo>0</modo>
+              <forma>1</forma>
+        </paxina>
+        <paxina id="20" >
+              <tipo>19</tipo>
+              <cabeceira>Averigua  a palabra segreda .</cabeceira>
+              <imaxe>alfon.jpg</imaxe>
+              <texto><![CDATA[Foi un rei de España importante, con número 9 ,  pero aínda houbo outros  con ese nome e un número máis alto . Como se chama a rúa?]]></texto>
+              <resp texto="">Afonso IX</resp>
+              <modo>0</modo>
+              <forma>0</forma>
+        </paxina>
+        <paxina id="21" >
+              <tipo>13</tipo>
+              <cabeceira>Asocia casas con rúas.</cabeceira>
+              <unir texto="Casa.M. de María Pita">Ferrarías</unir>
+              <unir texto="Casa Pazo de Cornide">Damas</unir>
+              <unir texto="C.de Rosalía de Castro">Príncipe</unir>
+              <unir texto="Mus.Emilia Pardo Bazán">Tabernas</unir>
+        </paxina>
+        <paxina id="22" >
+              <tipo>34</tipo>
+              <cabeceira>Ordena  esta oración .</cabeceira>
+              <imaxe>jardin-san-carlos-coruna.jpg</imaxe>
+              <forma>1</forma>
+              <modo>1</modo>
+              <completa>&quot;No xardín de San Carlos antigamente houbo un polvorín&quot;</completa>
+        </paxina>
+        <paxina id="23" >
+              <tipo>34</tipo>
+              <cabeceira>Ordena  esta oración .</cabeceira>
+              <imaxe>psani_miguel.jpg</imaxe>
+              <forma>1</forma>
+              <modo>1</modo>
+              <completa>&quot;A Porta de San Miguel desemboca nun pequeno embarcadoiro&quot;</completa>
+        </paxina>
+        <paxina id="24" >
+              <tipo>13</tipo>
+              <cabeceira>Relaciona rúas e sitios.</cabeceira>
+              <unir texto="Arq. Histórico Galicia">Rúa  San Francisco</unir>
+              <unir texto="Real Academia Galega">Rúa  Tabernas</unir>
+              <unir texto="Reitorado Univ. Coruña">Rúa  Maestranza</unir>
+        </paxina>
+        <paxina id="25" >
+              <tipo>13</tipo>
+              <cabeceira>Sobre o  Castelo de San  Antón</cabeceira>
+              <unir texto="Inicialmente foi">un lazareto</unir>
+              <unir texto="Máis tarde foi">unha prisión</unir>
+              <unir texto="Hoxe é">un museo arqueolóxico</unir>
+        </paxina>
+        <paxina id="26" >
+              <tipo>11</tipo>
+              <cabeceira>Identifica estes sitios.</cabeceira>
+              <modo>3</modo>
+              <cousa nome="Praza de Santa María">Pabl1_(3).jpg</cousa>
+              <cousa nome="Praza das Bárbaras">Pabl1_(1).jpg</cousa>
+              <cousa nome="Rúa Damas">P1210119w.JPG</cousa>
+              <cousa nome="Rúa Sinagoga">Pabl1_(2).jpg</cousa>
+              <cousa nome="Rúa de Santa María">P3250099.JPG</cousa>
+        </paxina>
+        <paxina id="27" >
+              <tipo>28</tipo>
+              <cabeceira>Saber máis da Cidade Vella. Enlaces de interés.</cabeceira>
+              <boton texto="Rúas e debuxos da Cidade Vella">http://issuu.com/eduissu/docs/caderno_3_3245ab5459b296?e=5608840/3025569</boton>
+              <boton texto="As murallas da Cidade  Vella">http://blog5montel.blogspot.com.es/2013/05/unhaparte-dos-800-anos-da-historia-da.html</boton>
+              <boton texto="Información xeral e mapa.">http://www.ciudadviejacoruna.es/folleto%20cidade%20vella.pdf</boton>
+              <boton texto="A Cidade Vella en Galipedia">https://gl.wikipedia.org/wiki/Cidade_Vella_da_Coru%C3%B1a</boton>
+        </paxina>
+        <paxina id="28" >
+              <tipo>2</tipo>
+              <cabeceira>Póster da Cidade Vella do CEIP CIDADE VELLA</cabeceira>
+              <imaxe posx="204" posy="-3">20151112_105333g.jpg</imaxe>
+              <texto posx="736" posy="435" ancho="31" largo="37"><![CDATA[<font size="12"></font>]]></texto>
+              <cfondo>B3B698</cfondo>
+              <ctexto>BBBB00</ctexto>
+              <chtml>1</chtml>
+        </paxina>
+        <paxina id="29" >
+              <tipo>27</tipo>
+              <cabeceira>Maqueta elaborada no colexio con anacos de cartóns . Curso 2012/13</cabeceira>
+              <imaxe>mtn3.JPG</imaxe>
+              <etiqueta>mt4.JPG</etiqueta>
+              <etiqueta>mt5a.JPG</etiqueta>
+              <etiqueta>mtt1.jpg</etiqueta>
+              <etiqueta>mtt2.JPG</etiqueta>
+              <etiqueta>mtt3.JPG</etiqueta>
+              <etiqueta>mtt4.JPG</etiqueta>
+        </paxina>
+        <paxina id="30" >
+              <tipo>2</tipo>
+              <cabeceira>INFORMACIÓN COMPLEMENTARIA</cabeceira>
+              <texto posx="50" posy="50" ancho="641" largo="236"><![CDATA[
+<p align="left">
+<font color="#000000" face="Verdana" size="12"><br>
+                    <br>
+<br>
+</font><font color="#000000" face="Verdana" size="32">Esta versión de Lim non  precisa para funcionar ben o plug-in   Flash  . Vai exclusivamente con código html. <br>
+</font></p>
+]]></texto>
+              <cfondo>FFFFFF</cfondo>
+              <ctexto>000000</ctexto>
+              <chtml>1</chtml>
+        </paxina>
+    </libro>
+</lim>
